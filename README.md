@@ -1,10 +1,25 @@
 # keycounter
-## overview
-this program let you allow to count how many type in a day, week or etc. 
+A simple keyboard count system program work on Linux terminal. Written by C.
 
-## How to use
-move to src/main.cpp directory and run "g++ main.cpp" and run "a.out"
+## Overview
+This program, written in C, counts the number of keystrokes and displays the count in real time on the terminal.
+
+## Usage
+
+cd src/vx.x
+
+g++ main.c
+
+./a.out
+
+## Images 
+
+## Features
+- Real time keyboard input counting system.
+- Terminal base.
+
+## Vision
+I am going to save system on version upper 1.1.
 
 ## LISCENCE
-Please refer the License
-license are below. "[LICENSE](LICENSE)"
+license is "[LICENSE](LICENSE)"
