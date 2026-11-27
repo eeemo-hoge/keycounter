@@ -12,7 +12,9 @@ g++ main.c
 
 ./a.out
 
-## Images 
+## Images
+
+![Keycounter screenshot](images/keyconter_review.png)
 
 ## Features
 - Real time keyboard input counting system.
